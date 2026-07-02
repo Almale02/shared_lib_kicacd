@@ -1,0 +1,6 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "lcsc_footprints") (type "KiCad") (uri "${KIPRJMOD}/libs/lcsc/footprints.pretty") (options "") (descr "LCSC imported footprints") (disabled))
+	(lib (name "footprints") (type "KiCad") (uri "${KIPRJMOD}/libs/footprints.pretty") (options "") (descr ""))
+	(lib (name "danad_footprints") (type "KiCad") (uri "${KIPRJMOD}/libs/danad_footprints.pretty") (options "") (descr ""))
+)
