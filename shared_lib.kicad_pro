@@ -620,6 +620,14 @@
     "meta": {
       "version": 1
     },
+    "ngspice": {
+      "fix_include_paths": false,
+      "meta": {
+        "version": 0
+      },
+      "model_mode": 4,
+      "workbook_filename": ""
+    },
     "page_layout_descr_file": "",
     "plot_directory": "",
     "reuse_designators": true,
@@ -632,7 +640,7 @@
         "uuid": "40bff936-d54d-4b24-b767-09b2da8963b3"
       }
     ],
-    "used_designators": "BT1",
+    "used_designators": "Q1,MES1,#PWR1",
     "variants": []
   },
   "sheets": [
